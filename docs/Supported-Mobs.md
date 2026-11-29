@@ -21,10 +21,12 @@ RS-MobCages supports the following mobs:
 - Goat
 - Llama
 - Mooshroom
+- Ocelot
 - Panda
 - Pig
 - Sheep
 - Rabbit
+- Turtle
 - Horse
 - Donkey
 
