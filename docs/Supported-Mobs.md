@@ -42,12 +42,14 @@ RS-MobCages supports the following mobs:
 ### Villagers
 
 - Villager
+- Pillager
 
 ### Hostile Mobs
 
 - Slime
 - Creeper
 - Magma Cube
+- Phantom
 - Zombie
 - Spider
 - Skeleton
